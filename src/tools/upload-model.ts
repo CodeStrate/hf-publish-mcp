@@ -14,7 +14,7 @@ export function registerUploadModel(server: McpServer) {
     server.registerTool(
         "upload_model",
         {
-            description: "Upload a model or adapter directory to HuggingFace. Returns a jobId immediately — use get_model_upload_status to track progress.",
+            description: "Upload a model or adapter directory to HuggingFace. Returns a jobId immediately — use get_job_status to track progress.",
             inputSchema: {
                 repoId: z.string().describe("Owner/repo-name, e.g. google/gemma-4-12B, created if absent."),
                 localDir: z.string().describe("Absolute path to the model/checkpoint/adapter directory."),
